@@ -1,6 +1,6 @@
 ---
 name: creative-curator
-description: Run a three-phase checklist on any AI creative concept: drafting (before generation), production (during generation), and curation (before shipping). Catches the failure modes that produce sloppy AI or beautiful AI that performs badly. Use before publishing any AI-generated ad creative.
+description: "Run a three-phase checklist on any AI creative concept: drafting (before generation), production (during generation), and curation (before shipping). Catches the failure modes that produce sloppy AI or beautiful AI that performs badly. Use before publishing any AI-generated ad creative."
 ---
 
 # Creative Curator
